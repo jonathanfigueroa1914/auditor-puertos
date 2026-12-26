@@ -1,0 +1,7 @@
+Auditoría de 127.0.0.1 - 2026-12-25 19:17:42
+Puerto 445 (SMB): ABIERTO - riesgo ALTO
+
+Auditoría de 127.0.0.1 - 2026-12-25 19:20:41
+Puerto 445 (SMB): ABIERTO - riesgo ALTO
+Puerto 8000 (HTTP de prueba): ABIERTO - riesgo BAJO
+
